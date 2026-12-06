@@ -1,4 +1,4 @@
-# limeguage121
+# limeguage
 
 《Among Us》BepInEx 6（IL2CPP）插件：把主页换成 limeguage 风格的天蓝主题，并在大厅里加上房间装饰。
 
@@ -35,3 +35,4 @@ Among Us/BepInEx/plugins/
 ## 版本
 
 - 1.2.0 — 单文件合并版；天蓝主题、大厅装饰、延迟行、QQ 群按钮
+
