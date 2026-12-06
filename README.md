@@ -18,7 +18,7 @@
 ## 安装
 
 1. 游戏装好 BepInEx 6（IL2CPP 版，`win_x64`）
-2. 把 `limeguage121.dll` 丢进
+2. 把 `limeguage100.dll` 丢进
 
 ```
 Among Us/BepInEx/plugins/
@@ -34,5 +34,6 @@ Among Us/BepInEx/plugins/
 
 ## 版本
 
-- 1.2.0 — 单文件合并版；天蓝主题、大厅装饰、延迟行、QQ 群按钮
+- 1.0.0 — 单文件合并版；天蓝主题、大厅装饰、延迟行、QQ 群按钮
+
 
